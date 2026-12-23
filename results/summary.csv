@@ -1,0 +1,5 @@
+cell,cycles,first_capacity_Ah,last_capacity_Ah,cutoff_voltage_V,fade_rate_pct_per_cycle,first_cycle_below_80pct,stays_below_80pct_from,abnormal_cycles,abnormal_above_trend,abnormal_after_long_rest
+B0005,168,1.856,1.325,2.7,0.2083,101,105,9,8,5
+B0006,168,2.035,1.186,2.5,0.2499,61,61,21,16,9
+B0007,168,1.891,1.432,2.199,0.1729,124,124,6,6,3
+B0018,132,1.855,1.341,2.499,0.2117,75,75,8,6,6
